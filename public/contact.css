@@ -1,0 +1,12 @@
+body {
+      background-color: #f8f9fa;
+      color: #333;
+    }
+    .logo {
+      max-width: 150px;
+      height: auto;
+      margin-bottom: 20px;
+    }
+    .contact-link {
+      font-size: 1.25rem;
+    }

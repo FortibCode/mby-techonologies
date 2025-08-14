@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CONTACTEZ - NOUS | M'BY Technologies</title>
+ <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+  <link rel="shortcut icon" href="/images/favicon-96x96.png" type="image/x-icon">
+
+  <link rel="stylesheet" href="contact.css">
+ 
+</head>
+<body>
+
+<div class="container py-5">
+  <div class="text-center">
+    <!-- Logo : remplace 'logo.png' par le chemin vers ton logo -->
+    <img src="/images/logo.jpg" class="img w-25 rounded rounded-md shadow shadow-md  cursor-pointer" alt="Logo de l'entreprise" class="logo mx-auto d-block" />
+  </div>
+
+  <h1 class="text-center mt-2 mb-4" id="title">Contactez-nous</h1>
+
+  <div class="list-group mb-4">
+    <div class="list-group-item d-flex justify-content-between align-items-center" id="whatsapp">
+      <span><strong>WhatsApp :</strong></span>
+      <a href="https://wa.me/242067567566" target="_blank" rel="noopener" class="contact-link fw-bold text-decoration-none">+242 067567566</a>
+    </div>
+    <div class="list-group-item d-flex justify-content-between align-items-center" id="email">
+      <span><strong>Email :</strong></span>
+      <a href="mailto:compt@gmail.com" class="contact-link  text-decoration-none">compt@gmail.com</a>
+    </div>
+    <div class="list-group-item d-flex justify-content-between align-items-center" id="phone">
+      <span><strong>Téléphone :</strong></span>
+      <a href="tel:+242066666675" class="contact-link text-decoration-none">+242 066666675</a>
+    </div>
+  </div>
+
+  <label for="language-select" id="select-label" class="form-label">Choisissez la langue :</label>
+  <select id="language-select" class="form-select" aria-label="Sélection langue">
+    <option value="fr" selected>Français</option>
+    <option value="en">English</option>
+    <option value="es">Español</option>
+    <option value="de">Deutsch</option>
+    <option value="it">Italiano</option>
+    <option value="pt">Português</option>
+    <option value="ru">Русский</option>
+    <option value="zh">中文</option>
+    <option value="ja">日本語</option>
+    <option value="ar">العربية</option>
+  </select>
+</div>
+
+<!-- Bootstrap JS Bundle avec Popper (nécessaire si tu veux des composants interactifs) -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.4.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<script src="/public/service.js"></script>
+
+
+</body>
+</html>

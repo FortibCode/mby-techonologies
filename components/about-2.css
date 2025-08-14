@@ -1,0 +1,22 @@
+/* Section chiffres clé */
+
+.stats-section {
+    background: linear-gradient(135deg, #001f3f, #003366);
+  }
+  .stat-card {
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 15px;
+    transition: transform 0.3s ease, background 0.3s ease;
+  }
+  .stat-card:hover {
+    transform: translateY(-10px);
+    background: rgba(255, 255, 255, 0.1);
+  }
+  .stat-card h2 {
+    font-weight: bold;
+    color: #fff;
+  }
+  .stat-card p {
+    color: #ccc;
+    margin-top: 10px;
+  }

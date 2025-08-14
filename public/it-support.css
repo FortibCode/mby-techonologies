@@ -1,0 +1,34 @@
+ /* Espace en haut pour ne pas coller à la navbar */
+  #it-support {
+    padding-top: 100px; /* ajuste selon la hauteur de ta navbar */
+    padding-bottom: 80px;
+    background-color: #f8f9fa;
+  }
+
+  .it-card {
+    border-radius: 1rem;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+    background: white;
+  }
+  .it-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 20px rgba(0, 123, 255, 0.3);
+  }
+
+  .it-card img {
+    width: 90px;
+    height: 90px;
+    object-fit: contain;
+    margin-top: 1.5rem;
+  }
+
+  .it-card h5 {
+    margin-top: 1rem;
+    color: #007bff;
+    font-weight: 600;
+  }
+
+  .it-card p {
+    color: #6c757d;
+  }

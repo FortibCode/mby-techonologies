@@ -1,0 +1,21 @@
+/* Texte blanc légèrement transparent */
+  .text-white-75 {
+    color: rgba(255, 255, 255, 0.75);
+  }
+  
+  /* Effet au survol sur le bouton */
+  a.btn-gradient:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px rgba(27, 153, 139, 0.7);
+    text-decoration: none;
+  }
+
+  /* Responsive ajustement du texte */
+  @media (max-width: 768px) {
+    h2.display-4 {
+      font-size: 2rem;
+    }
+    p.lead {
+      font-size: 1rem;
+    }
+  }

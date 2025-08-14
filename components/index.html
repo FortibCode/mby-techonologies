@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ACCUEIL | M'BY Technologies</title>
+
+  <!-- Link css -->
+
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet" />
+
+  <!-- FontAwesome -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet" />
+
+  <!-- Animate.css -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" rel="stylesheet" />
+
+  <!-- Favicon -->
+  <link rel="shortcut icon" href="/images/favicon-96x96.png" type="image/x-icon" />
+
+
+</head>
+<body>
+
+    <!-- La barre de navigation de notre site -->
+
+    <header id="header">
+        <nav class="navbar navbar-expand-lg navbar-white bg-white shadow-sm fixed-top">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="index.html">
+            <img src="/images/logo.jpg" alt="Logo M'BY Technologies" width="70" class="me-2 rounded-circle" />
+            <span class="text-primary text-uppercase fw-bold">M'BY Technologies</span>
+            </a>
+            <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNavDropdown"
+            aria-controls="navbarNavDropdown"
+            aria-expanded="false"
+            aria-label="Basculer la navigation"
+            >
+            <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNavDropdown">
+            <ul class="navbar-nav ms-auto mb-2 mb-lg-0 fw-semibold">
+                <li class="nav-item">
+                <a class="nav-link active text-primary" aria-current="page" href="index.html">
+                    <i class="bi bi-house-door-fill me-2"></i>Accueil
+                </a>
+                </li>
+                <li class="nav-item">
+                <a class="nav-link text-primary" href="about.html">
+                    <i class="bi bi-person-circle me-2"></i>À Propos
+                </a>
+                </li>
+                <li class="nav-item dropdown">
+                <a
+                    class="nav-link dropdown-toggle text-primary"
+                    href="#"
+                    id="servicesDropdown"
+                    role="button"
+                    data-bs-toggle="dropdown"
+                    aria-expanded="false"
+                >
+                    <i class="bi bi-gear-fill me-2"></i>Services
+                </a>
+                <ul class="dropdown-menu" aria-labelledby="servicesDropdown">
+                    <li><a class="dropdown-item" href="/public/developpement.html">Developpement Logiciel</a></li>
+                    <li><a class="dropdown-item" href="/public/it-support.html">IT Support</a></li>
+                </ul>
+                </li>
+                <li class="nav-item">
+                <a class="nav-link text-primary" href="/public/contact.html">
+                    <i class="bi bi-telephone-fill me-2"></i>Contact
+                </a>
+                </li>
+
+                    
+            </ul>
+            </div>
+        </div>
+        </nav>
+  </header>
+
+  <main class="mt-5 pt-4">
+        <!-- Carousel -->
+        <section id="section-id">
+        <div
+            id="carouselExampleCaptions"
+            class="carousel slide"
+            data-bs-ride="carousel"
+            data-bs-interval="5000"
+            data-bs-pause="hover"
+        >
+            <div class="carousel-indicators">
+            <button
+                type="button"
+                data-bs-target="#carouselExampleCaptions"
+                data-bs-slide-to="0"
+                class="active"
+                aria-current="true"
+                aria-label="Slide 1"
+            ></button>
+            <button
+                type="button"
+                data-bs-target="#carouselExampleCaptions"
+                data-bs-slide-to="1"
+                aria-label="Slide 2"
+            ></button>
+            <button
+                type="button"
+                data-bs-target="#carouselExampleCaptions"
+                data-bs-slide-to="2"
+                aria-label="Slide 3"
+            ></button>
+            <button
+                type="button"
+                data-bs-target="#carouselExampleCaptions"
+                data-bs-slide-to="3"
+                aria-label="Slide 4"
+            ></button>
+            </div>
+
+            <div class="carousel-inner">
+            <!-- Slide 1 -->
+            <div class="carousel-item active">
+                <img src="/images/bgentreprise.png" class="d-block w-100" alt="Entreprise" />
+                <div
+                class="carousel-caption d-flex flex-column justify-content-center align-items-center h-100 animate__animated animate__fadeIn"
+                >
+                <h1 class="display-4 fw-bold text-white">Bienvenue chez M'BY Technologies</h1>
+                <p class="lead text-white mb-4">
+                    Nous sommes convaincus que vous serez satisfaits de nos services.
+                </p>
+                <div>
+                    <a href="about.html" class="btn btn-success btn-md me-3  shadow-sm">En savoir plus</a>
+                    <a href="/public/contact.html" class="btn btn-primary btn-md shadow-sm">Contactez-nous</a>
+                </div>
+                </div>
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="carousel-item">
+                <img src="/images/dev.jpg" class="d-block w-100" alt="Développement" />
+                <div
+                class="carousel-caption d-flex flex-column justify-content-center align-items-center h-100 animate__animated animate__fadeIn"
+                >
+                <h2 class="display-5 fw-bold text-white">Des développeurs passionnés</h2>
+                <p class="lead text-white mb-4">Nous réalisons vos projets web et mobiles sur mesure.</p>
+                <div>
+                    <a href="/public/service.html" class="btn btn-success btn-md me-3 shadow-sm">Nos services</a>
+                    <a href="/public/contact.html" class="btn btn-primary btn-md shadow-sm">Contact</a>
+                </div>
+                </div>
+            </div>
+
+            <!-- Slide 3 -->
+            <div class="carousel-item">
+                <img src="/images/cloud.png" class="d-block w-100" alt="Cloud Services" />
+                <div
+                class="carousel-caption d-flex flex-column justify-content-center align-items-center h-100 animate__animated animate__fadeIn"
+                >
+                <h2 class="display-5 fw-bold text-white">Solutions Cloud Modernes</h2>
+                <p class="lead text-white mb-4">Hébergement sécurisé, sauvegarde automatique et plus encore.</p>
+                <div>
+                    <a href="/components/about.html" class="btn btn-success btn-md me-3 shadow-sm">En savoir plus</a>
+                    <a href="/public/it-support.html" class="btn btn-primary btn-md shadow-sm">Support</a>
+                </div>
+                </div>
+            </div>
+
+            <!-- Slide 4 -->
+            <div class="carousel-item">
+                <img src="/images/1_JUSbO0xkXPf2jtYLMSAZ8w.jpeg" class="d-block w-100" alt="Mobile Dev" />
+                <div
+                class="carousel-caption d-flex flex-column justify-content-center align-items-center h-100 animate__animated animate__fadeIn"
+                >
+                <h2 class="display-5 fw-bold text-white">Développement Mobile</h2>
+                <p class="lead text-white mb-4">
+                    Des applications performantes pour Android et iOS.
+                </p>
+                <div>
+                    <a href="/public/developpement.html" class="btn btn-success btn-md me-3 shadow-sm">Voir plus</a>
+                    <a href="/public/contact.html" class="btn btn-primary btn-md shadow-sm">Demander un devis</a>
+                </div>
+                </div>
+            </div>
+            </div>
+
+            <button
+            class="carousel-control-prev"
+            type="button"
+            data-bs-target="#carouselExampleCaptions"
+            data-bs-slide="prev"
+            >
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Précédent</span>
+            </button>
+            <button
+            class="carousel-control-next"
+            type="button"
+            data-bs-target="#carouselExampleCaptions"
+            data-bs-slide="next"
+            >
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Suivant</span>
+            </button>
+        </div>
+        </section>
+
+        <hr class="my-5 border-4 border-success w-50 mx-auto" />
+
+        <!-- À propos -->
+        <section class="principale">
+        <h2 class="text-center text-uppercase  text-success fw-bold mb-4">A Propos de nous</h2>
+        <hr class="mx-auto mb-5" style="width: 80px; border-top: 3px solid #0953C2;" />
+        <p>
+            <span>M’BY Technologies</span> est une entreprise innovante spécialisée dans les solutions digitales sur
+            mesure destinées aux entreprises, organisations et particuliers. Nous accompagnons nos clients dans leur
+            transformation numérique à travers la conception et le développement d’outils technologiques performants,
+            modernes et adaptés à leurs besoins spécifiques.
+        </p>
+        <a href="about.html" id="button" role="button" aria-label="Contactez-nous">
+            En savoir plus
+            <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="18"
+            height="18"
+            fill="currentColor"
+            class="bi bi-arrow-right"
+            viewBox="0 0 16 16"
+            aria-hidden="true"
+            focusable="false"
+            >
+            <path
+                fill-rule="evenodd"
+                d="M1 8a.5.5 0 0 1 .5-.5h11.793l-3.147-3.146a.5.5 0 0 1
+                .708-.708l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 0 1-.708-.708L13.293
+                8.5H1.5A.5.5 0 0 1 1 8"
+            />
+            </svg>
+        </a>
+    </section>
+
+    <!-- Nos Services -->
+    <section class="entreprise py-5 bg-light">
+      <div class="container">
+        <h2 class="text-center text-uppercase text-success fw-bold mb-4">Nos Services</h2>
+        <hr class="mx-auto mb-5" style="width: 80px; border-top: 3px solid #0953C2;" />
+
+        <div class="row g-4">
+          <!-- Service 1 -->
+          <div class="col-md-6 col-lg-4">
+            <div class="card h-100 shadow service-card text-center p-4">
+              <i class="fas fa-globe fa-4x text-primary mb-3"></i>
+              <h5 class="fw-bold mb-3">Création de sites web</h5>
+              <p>Conception de sites modernes, adaptatifs et optimisés pour tous les supports (vitrine, e-commerce, blog...)</p>
+            </div>
+          </div>
+
+          <!-- Service 2 -->
+          <div class="col-md-6 col-lg-4">
+            <div class="card h-100 shadow service-card text-center p-4">
+              <i class="fas fa-code fa-4x text-success mb-3"></i>
+              <h5 class="fw-bold mb-3">Applications web</h5>
+              <p>Développement d'applications web sur mesure, performantes et évolutives pour répondre à vos besoins métiers.</p>
+            </div>
+          </div>
+
+          <!-- Service 3 -->
+          <div class="col-md-6 col-lg-4">
+            <div class="card h-100 shadow service-card text-center p-4">
+              <i class="fas fa-desktop fa-4x text-warning mb-3"></i>
+              <h5 class="fw-bold mb-3">Applications Desktop</h5>
+              <p>Création d'applications de bureau puissantes, sécurisées et adaptées aux environnements Windows, Linux ou MacOS.</p>
+            </div>
+          </div>
+
+          <!-- Service 4 -->
+          <div class="col-md-6 col-lg-4">
+            <div class="card h-100 shadow service-card text-center p-4">
+              <i class="fas fa-mobile-alt fa-4x text-danger mb-3"></i>
+              <h5 class="fw-bold mb-3">Applications mobiles</h5>
+              <p>Développement d’applications mobiles intuitives et performantes pour Android & iOS avec des interfaces modernes.</p>
+            </div>
+          </div>
+
+                    <!-- Service 5 -->
+          <div class="col-md-6 col-lg-4">
+            <div class="card h-100 shadow service-card text-center p-4">
+              <i class="fas fa-headset fa-4x text-info mb-3"></i>
+              <h5 class="fw-bold mb-3">IT Support</h5>
+              <p>Assistance technique, dépannage, maintenance informatique et conseil en infrastructure pour garantir votre productivité.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact pour nous ontater -->
+    <section class="contact my-5 w-100">
+      <div class="container text-center">
+        <h3 class="mb-3 fw-bold text-uppercase text-success">Contact</h3>
+        <hr class="mx-auto mb-4 w-25 border-success" />
+        <p class="mb-5 fs-5">Vous pouvez nous contacter par téléphone, via WhatsApp ou par notre adresse email.</p>
+
+        <div class="row g-4 justify-content-center">
+          <!-- Téléphone -->
+          <div class="col-md-4">
+            <div class="card h-100 p-4 shadow rounded-4">
+              <div class="d-flex align-items-center justify-content-center">
+                <i class="fas fa-phone-alt text-primary me-3 fs-2"></i>
+                <div>
+                  <h5 class="mb-1 fw-bold">Téléphone</h5>
+                  <a class="tel fw-bold " href="tel:+242066666675">+242 06 666 66 75</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- WhatsApp de notre entreprise -->
+          <div class="col-md-4">
+            <div class="card h-100 p-4 shadow rounded-4">
+              <div class="d-flex align-items-center justify-content-center">
+                <i class="fab fa-whatsapp text-success me-3 fs-2"></i>
+                <div>
+                  <h5 class="mb-1 fw-bold">WhatsApp</h5>
+                  <p class="mb-0">
+                    <a class=" tel fw-bold" href="https://wa.me/242067567568" target="_blank" rel="noopener noreferrer"
+                      >Envoyer un message</a
+                    >
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- aresse Email -->
+          <div class="col-md-4">
+            <div class="card h-100 p-4 shadow rounded-4">
+              <div class="d-flex align-items-center justify-content-center">
+                <i class="fas fa-envelope text-danger me-3 fs-2"></i>
+                <div>
+                  <h5 class="mb-1 fw-bold">Email</h5>
+                  <p class="mb-0">
+                    <a class=" tel  fw-bold " href="mailto:compt@gmail.com">compt@gmail.com</a>
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-success text-light py-4 mt-5">
+    <div class="container">
+      <div class="row align-items-center">
+        <!-- Logo entreprise -->
+        <div class="col-md-3 mb-3 text-center text-md-start">
+          <img src="/images/logo.jpg" alt="Logo M'BY Technologies" style="max-width: 90px; height: auto" class="rounded-circle" />
+        </div>
+
+        <!-- Contact résumé -->
+        <div class="col-md-3 mb-3">
+          <h5>Contactez-nous</h5>
+          <p><a href="tel:+242066666675" class="text-light text-decoration-none">+242 06 666 66 75</a></p>
+          <p><a href="mailto:compt@gmail.com" class="text-light text-decoration-none">compt@gmail.com</a></p>
+          <p><a href="https://wa.me/242067567568" target="_blank" class="text-light text-decoration-none" rel="noopener noreferrer">WhatsApp</a></p>
+        </div>
+
+        <!-- Liens utiles -->
+        <div class="col-md-3 mb-3">
+          <h5>Liens utiles</h5>
+          <ul class="list-unstyled">
+            <li><a href="index.html" class="text-light text-decoration-none">Accueil</a></li>
+            <li><a href="/public/service.html" class="text-light text-decoration-none">Services</a></li>
+            <li><a href="about.html" class="text-light text-decoration-none">À propos</a></li>
+            <li><a href="/public/contact.html" class="text-light text-decoration-none">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Réseaux sociaux -->
+        <div class="col-md-3 mb-3 text-center text-md-start">
+          <h5>Suivez-nous</h5>
+          <a href="#" class="text-light me-3 fs-4" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" class="text-light me-3 fs-4" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          <a href="#" class="text-light me-3 fs-4" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#" class="text-light fs-4" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        </div>
+      </div>
+
+      <hr class="border-light" />
+
+      <div class="text-center small">&copy; 2025 M'BY Technologies. Tous droits réservés.</div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap Bundle with Popper -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+
+    
+
+    
+</body>
+</html>
+
